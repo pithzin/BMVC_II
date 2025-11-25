@@ -1,0 +1,232 @@
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f4f4f8;
+    color: #222;
+}
+
+.topbar {
+    background: #2c3e50;
+    color: #fff;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.topbar nav a {
+    color: #ecf0f1;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.topbar nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 960px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.footer {
+    text-align: center;
+    padding: 16px;
+    font-size: 12px;
+    color: #777;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 12px 14px 16px;
+}
+
+.card-body h3 {
+    margin: 0 0 4px;
+    font-size: 16px;
+}
+
+.card-body .cidade {
+    margin: 0 0 6px;
+    font-size: 13px;
+    color: #666;
+}
+
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-primario {
+    background: #3498db;
+    border-color: #3498db;
+    color: #fff;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.header-lista {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tabela th,
+.tabela td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.tabela th {
+    background: #ecf0f1;
+    text-align: left;
+}
+
+.link-acao,
+.btn-link {
+    font-size: 13px;
+    color: #2980b9;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.link-acao:hover,
+.btn-link:hover {
+    text-decoration: underline;
+}
+
+.formulario {
+    background: #fff;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    max-width: 520px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    margin-top: 2px;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.detalhes {
+    display: flex;
+    gap: 20px;
+    background: #fff;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.detalhes-img {
+    width: 320px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.detalhes-conteudo {
+    flex: 1;
+}
+
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+}
+
+.badge-verde {
+    background: #27ae60;
+    color: #fff;
+}
+
+.badge-cinza {
+    background: #bdc3c7;
+    color: #2c3e50;
+}
+
+body.tema-escuro {
+    background: #1f2933;
+    color: #f9fafb;
+}
+
+body.tema-escuro .card,
+body.tema-escuro .formulario,
+body.tema-escuro .tabela,
+body.tema-escuro .detalhes {
+    background: #111827;
+    color: #f9fafb;
+}
+
+body.tema-escuro .tabela th {
+    background: #111827;
+}
+
+body.tema-escuro .topbar {
+    background: #111827;
+}
